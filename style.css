@@ -1,374 +1,326 @@
-@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;700&family=Lato:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
-/* =========================
-   Global
-========================= */
-
-* {
-  box-sizing: border-box;
+*{
+    box-sizing:border-box;
 }
 
-html {
-  scroll-behavior: smooth;
+html{
+    scroll-behavior:smooth;
 }
 
-body {
-  font-family: 'Lato', sans-serif;
-  background-color: #333;
-  color: #222;
-  overflow-x: hidden;
-  margin: 0;
+body{
+    margin:0;
+    font-family:'Inter',sans-serif;
+    background:#2e3138;
+    overflow-x:hidden;
 }
 
-/* =========================
-   Rotating Page
-========================= */
+/* ROTATING PAGE */
 
-.page-container {
-  background-color: #fafafa;
-  transform-origin: top left;
-  transition: transform 0.5s linear;
-  width: 100vw;
-  min-height: 100vh;
-  padding: 50px;
+.page-container{
+    background:#f8fafc;
+    min-height:100vh;
+    width:100vw;
+    padding:60px;
+    transform-origin:top left;
+    transition:transform .5s linear;
 }
 
-.page-container.show-nav {
-  transform: rotate(-20deg);
+.page-container.show-nav{
+    transform:rotate(-15deg);
 }
 
-/* =========================
-   Circle Menu
-========================= */
+/* NAVIGATION CIRCLE */
 
-.circle-container {
-  position: fixed;
-  top: -100px;
-  left: -100px;
+.circle-container{
+    position:fixed;
+    top:-65px;
+    left:-65px;
 }
 
-.circle {
-  background-color: #ff7979;
-  height: 200px;
-  width: 200px;
-  border-radius: 50%;
-  position: relative;
-  transition: transform 0.5s linear;
+.circle{
+    width:140px;
+    height:140px;
+    background:#ff6b6b;
+    border-radius:50%;
+    position:relative;
+    transition:transform .5s linear;
 }
 
-.page-container.show-nav .circle {
-  transform: rotate(-70deg);
+.page-container.show-nav .circle{
+    transform:rotate(-70deg);
 }
 
-.circle button {
-  cursor: pointer;
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  height: 100px;
-  background: transparent;
-  border: 0;
-  color: #fff;
-  font-size: 26px;
+.circle button{
+    position:absolute;
+    background:none;
+    border:none;
+    color:white;
+    cursor:pointer;
+    font-size:24px;
 }
 
-.circle button:focus {
-  outline: none;
+#open{
+    top:85px;
+    left:85px;
 }
 
-.circle button#open {
-  left: 60%;
+#close{
+    top:80px;
+    left:45px;
+    transform:rotate(90deg);
 }
 
-.circle button#close {
-  top: 60%;
-  transform: rotate(90deg);
-  transform-origin: top left;
+/* SIDE MENU */
+
+nav{
+    position:fixed;
+    left:0;
+    bottom:40px;
+    z-index:100;
 }
 
-/* =========================
-   Navigation
-========================= */
-
-nav {
-  position: fixed;
-  bottom: 40px;
-  left: 0;
-  z-index: 100;
+nav ul{
+    list-style:none;
+    padding-left:30px;
 }
 
-nav ul {
-  list-style: none;
-  padding-left: 30px;
+nav ul li{
+    margin:25px 0;
+    transform:translateX(-150%);
+    transition:.4s ease;
 }
 
-nav ul li {
-  color: #fff;
-  text-transform: uppercase;
-  margin: 30px 0;
-  transform: translateX(-100%);
-  transition: transform 0.4s ease-in;
+.page-container.show-nav + nav li{
+    transform:translateX(0);
 }
 
-.page-container.show-nav + nav li {
-  transform: translateX(0);
-  transition-delay: 0.3s;
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
 }
 
-nav ul li i {
-  margin-right: 10px;
-  font-size: 18px;
+nav i{
+    color:white;
+    margin-right:10px;
 }
 
-nav ul li + li {
-  margin-left: 15px;
-  transform: translateX(-150%);
+/* CONTENT */
+
+.content{
+    max-width:1400px;
+    margin:auto;
 }
 
-nav ul li + li + li {
-  margin-left: 30px;
-  transform: translateX(-200%);
+/* HERO */
+
+.hero{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+    margin-bottom:80px;
 }
 
-nav a {
-  color: white;
-  text-decoration: none;
-  transition: 0.3s;
+.hero h1{
+    font-size:56px;
+    margin:0 0 20px;
+    color:#0f172a;
 }
 
-nav a:hover {
-  color: #ff7979;
+.subtitle{
+    font-size:22px;
+    color:#2563eb;
+    margin-bottom:20px;
 }
 
-/* =========================
-   Content
-========================= */
-
-.content {
-  max-width: 1200px;
-  margin: 0 auto;
+.hero p{
+    line-height:1.8;
+    color:#475569;
 }
 
-.content h1 {
-  font-size: 3rem;
-  margin-bottom: 10px;
+.hero-image{
+    width:100%;
+    height:420px;
+    object-fit:cover;
+    border-radius:20px;
+    box-shadow:0 20px 50px rgba(0,0,0,.15);
 }
 
-.content small {
-  display: block;
-  margin-bottom: 20px;
-  color: #666;
-  font-size: 1.1rem;
+/* BUTTONS */
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    padding:14px 28px;
+    border-radius:10px;
+    font-weight:600;
 }
 
-.content p {
-  line-height: 1.7;
-  color: #444;
+.btn-light{
+    background:white;
+    color:#2563eb;
 }
 
-/* =========================
-   Hero Section
-========================= */
+/* SERVICES */
 
-.hero {
-  margin-bottom: 80px;
+.services{
+    margin-bottom:80px;
 }
 
-.hero-image {
-  width: 100%;
-  height: 450px;
-  object-fit: cover;
-  border-radius: 16px;
-  margin-top: 30px;
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+.services h2{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:40px;
 }
 
-/* =========================
-   Services
-========================= */
-
-.services {
-  margin-bottom: 80px;
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:24px;
 }
 
-.services h2 {
-  text-align: center;
-  margin-bottom: 40px;
-  font-size: 2rem;
+.service-card{
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.3s;
 }
 
-.services-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 30px;
+.service-card:hover{
+    transform:translateY(-8px);
 }
 
-.service-card {
-  background: white;
-  border-radius: 16px;
-  overflow: hidden;
-  box-shadow: 0 3px 15px rgba(0,0,0,.08);
-  transition: all 0.3s ease;
+.service-card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
 }
 
-.service-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 12px 30px rgba(0,0,0,.15);
+.service-card h3{
+    margin:20px;
 }
 
-.service-card img {
-  width: 100%;
-  height: 180px;
-  object-fit: cover;
+.service-card p{
+    margin:0 20px 25px;
+    line-height:1.7;
 }
 
-.service-card h3 {
-  margin: 20px 20px 10px;
+/* CTA */
+
+.cta{
+    background:linear-gradient(
+        135deg,
+        #2563eb,
+        #1d4ed8
+    );
+    color:white;
+    padding:70px;
+    text-align:center;
+    border-radius:24px;
+    margin-bottom:80px;
 }
 
-.service-card p {
-  margin: 0 20px 25px;
+.cta h2{
+    margin:0 0 20px;
+    color:white;
 }
 
-/* =========================
-   CTA
-========================= */
-
-.cta {
-  background: linear-gradient(135deg, #0066cc, #0054a6);
-  color: white;
-  text-align: center;
-  border-radius: 20px;
-  padding: 80px 40px;
-  margin: 80px 0;
+.cta p{
+    margin-bottom:30px;
 }
 
-.cta h2 {
-  margin-bottom: 15px;
+/* CONTACT */
+
+.contact{
+    text-align:center;
+    margin-bottom:80px;
 }
 
-.cta p {
-  color: rgba(255,255,255,.9);
-  margin-bottom: 30px;
+.contact h2{
+    font-size:40px;
+    margin-bottom:30px;
 }
 
-.btn {
-  display: inline-block;
-  background: white;
-  color: #0066cc;
-  text-decoration: none;
-  padding: 14px 28px;
-  border-radius: 8px;
-  font-weight: bold;
-  transition: 0.3s ease;
+.contact-grid{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    flex-wrap:wrap;
 }
 
-.btn:hover {
-  background: #f1f1f1;
+.contact-item{
+    background:white;
+    padding:20px 30px;
+    border-radius:14px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
 }
 
-/* =========================
-   Contact
-========================= */
-
-.contact {
-  text-align: center;
-  margin: 80px 0;
+.contact-item i{
+    color:#2563eb;
+    margin-right:10px;
 }
 
-.contact h2 {
-  margin-bottom: 20px;
+/* FOOTER */
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:30px;
+    border-radius:16px;
 }
 
-.contact p {
-  margin-bottom: 10px;
+/* RTL */
+
+html[dir="rtl"] .circle-container{
+    left:auto;
+    right:-65px;
 }
 
-/* =========================
-   Footer
-========================= */
-
-footer {
-  margin-top: 80px;
-  padding: 30px 0;
-  border-top: 1px solid #ddd;
-  text-align: center;
-  color: #777;
+html[dir="rtl"] .page-container.show-nav{
+    transform:rotate(15deg);
 }
 
-/* =========================
-   RTL Support
-========================= */
-
-html[dir="rtl"] body {
-  direction: rtl;
-  text-align: right;
-  font-family: 'Heebo', sans-serif;
+html[dir="rtl"] .page-container.show-nav .circle{
+    transform:rotate(70deg);
 }
 
-html[dir="rtl"] .circle-container {
-  left: auto;
-  right: -100px;
+html[dir="rtl"] nav{
+    left:auto;
+    right:0;
 }
 
-html[dir="rtl"] .page-container.show-nav {
-  transform: rotate(20deg);
-}
+/* MOBILE */
 
-html[dir="rtl"] .page-container.show-nav .circle {
-  transform: rotate(70deg);
-}
+@media(max-width:900px){
 
-html[dir="rtl"] nav {
-  left: auto;
-  right: 0;
-}
+    .page-container{
+        padding:30px;
+    }
 
-html[dir="rtl"] nav ul {
-  padding-left: 0;
-  padding-right: 30px;
-}
+    .hero{
+        grid-template-columns:1fr;
+    }
 
-html[dir="rtl"] nav ul li {
-  transform: translateX(100%);
-}
+    .hero h1{
+        font-size:36px;
+    }
 
-html[dir="rtl"] nav ul li + li {
-  margin-left: 0;
-  margin-right: 15px;
-  transform: translateX(150%);
-}
+    .hero-image{
+        height:250px;
+    }
 
-html[dir="rtl"] nav ul li + li + li {
-  margin-left: 0;
-  margin-right: 30px;
-  transform: translateX(200%);
-}
+    .services-grid{
+        grid-template-columns:1fr;
+    }
 
-html[dir="rtl"] nav ul li i {
-  margin-right: 0;
-  margin-left: 10px;
-}
-
-/* =========================
-   Mobile
-========================= */
-
-@media (max-width: 768px) {
-
-  .page-container {
-    padding: 30px;
-  }
-
-  .content h1 {
-    font-size: 2rem;
-  }
-
-  .hero-image {
-    height: 250px;
-  }
-
-  .cta {
-    padding: 50px 25px;
-  }
+    .cta{
+        padding:40px 25px;
+    }
 }
