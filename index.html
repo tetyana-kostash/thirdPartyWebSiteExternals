@@ -1,62 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <title>External Users PM Demo</title>
 
-  <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css">
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css"
+  />
 
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
 
 <div class="page-container">
 
+  <!-- Rotating Navigation -->
   <div class="circle-container">
     <div class="circle">
-      <button id="close">
+
+      <button id="close" aria-label="Close navigation">
         <i class="fas fa-times"></i>
       </button>
 
-      <button id="open">
+      <button id="open" aria-label="Open navigation">
         <i class="fas fa-bars"></i>
       </button>
+
     </div>
   </div>
 
+  <!-- Main Content -->
   <div class="content">
 
+    <!-- Hero -->
     <section id="home" class="hero">
 
       <div class="hero-text">
-        <h1>External Users Embedded Into Third-Party Websites</h1>
+
+        <h1>External Users Embedded Into Third‑Party Websites</h1>
 
         <p class="subtitle">
-          Secure access, seamless integration and AI-powered assistance
-          for external users.
+          Secure access, seamless integration, and AI-powered experiences.
         </p>
 
         <p>
-          Deliver personalized experiences to customers, partners and
-          contractors directly from your website while maintaining
-          enterprise-grade authentication and security.
+          Connect customers, partners, vendors, and contractors directly to
+          enterprise experiences through a secure, modern, and scalable
+          platform. Deliver personalized assistance while maintaining
+          enterprise-grade security and governance.
         </p>
 
-        <a href="#services" class="btn">
-          Explore Features
+        <a href="#features" class="btn">
+          Learn More
         </a>
+
       </div>
 
       <img
         class="hero-image"
         src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=80"
-        alt="Modern Office">
+        alt="Modern workspace"
+      />
+
     </section>
 
-    <section id="services" class="services">
+    <!-- Features -->
+    <section id="features" class="services">
 
       <h2>Key Capabilities</h2>
 
@@ -65,48 +78,54 @@
         <div class="service-card">
           <img
             src="https://images.unsplash.com/photo-1556155092-490a1ba16284?auto=format&fit=crop&w=900&q=80"
-            alt="Authentication">
+            alt="Authentication"
+          />
 
           <h3>Secure Authentication</h3>
 
           <p>
-            External users sign in securely through trusted identity providers.
+            Enable external users to securely access applications using trusted
+            sign-in experiences.
           </p>
         </div>
 
         <div class="service-card">
           <img
             src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=900&q=80"
-            alt="Profiles">
+            alt="Profiles"
+          />
 
           <h3>User Profiles</h3>
 
           <p>
-            Create personalized experiences using user profile information.
+            Personalize experiences using profile information and user context.
           </p>
         </div>
 
         <div class="service-card">
           <img
             src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"
-            alt="AI">
+            alt="Assistant"
+          />
 
           <h3>AI Assistant</h3>
 
           <p>
-            Provide conversational support directly inside your website.
+            Provide conversational support directly from your website or
+            customer portal.
           </p>
         </div>
 
         <div class="service-card">
           <img
             src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80"
-            alt="Analytics">
+            alt="Analytics"
+          />
 
           <h3>Analytics & Insights</h3>
 
           <p>
-            Understand user interactions and measure engagement.
+            Measure user interactions and understand customer engagement.
           </p>
         </div>
 
@@ -114,12 +133,14 @@
 
     </section>
 
+    <!-- CTA -->
     <section class="cta">
 
       <h2>Ready To Get Started?</h2>
 
       <p>
-        Connect external users to your business applications within minutes.
+        Deliver intelligent, secure, and personalized experiences to external
+        users in minutes.
       </p>
 
       <a href="#contact" class="btn btn-light">
@@ -128,6 +149,7 @@
 
     </section>
 
+    <!-- Contact -->
     <section id="contact" class="contact">
 
       <h2>Contact Us</h2>
@@ -148,34 +170,38 @@
 
     </section>
 
+    <!-- Footer -->
     <footer>
-      © 2026 External Users PM Demo
+      © 2026 External Users PM Demo. All Rights Reserved.
     </footer>
 
   </div>
+
 </div>
 
+<!-- Side Navigation -->
 <nav>
   <ul>
+
     <li>
       <i class="fas fa-home"></i>
       <a href="#home">Home</a>
     </li>
 
     <li>
-      <i class="fas fa-briefcase"></i>
-      <a href="#services">Features</a>
+      <i class="fas fa-th-large"></i>
+      <a href="#features">Features</a>
     </li>
 
     <li>
       <i class="fas fa-envelope"></i>
       <a href="#contact">Contact</a>
     </li>
+
   </ul>
 </nav>
 
-<script src="script.js"></script>
-
+<!-- RTL Support -->
 <script>
 (function () {
   const lang = (navigator.language || '').toLowerCase();
@@ -185,6 +211,17 @@
     document.documentElement.dir = 'rtl';
   }
 })();
+</script>
+
+<!-- Rotating Navigation -->
+<script src="script.js"></script>
+
+<!-- Floating Assistant Button -->
+<script
+  defer
+  src="https://ncpdwp-pmdemoenv2-eu-dwp.int.dsomlabs.helixops.ai/dwp/navigator/script/navigator-trigger.min.js"
+  type="text/javascript"
+  id="dwp-navigator__trigger-script">
 </script>
 
 </body>
