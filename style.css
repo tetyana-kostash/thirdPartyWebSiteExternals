@@ -1,7 +1,15 @@
-@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;700&family=Lato&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;700&family=Lato:wght@300;400;700&display=swap');
+
+/* =========================
+   Global
+========================= */
 
 * {
   box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
@@ -12,7 +20,11 @@ body {
   margin: 0;
 }
 
-.container {
+/* =========================
+   Rotating Page
+========================= */
+
+.page-container {
   background-color: #fafafa;
   transform-origin: top left;
   transition: transform 0.5s linear;
@@ -21,9 +33,13 @@ body {
   padding: 50px;
 }
 
-.container.show-nav {
+.page-container.show-nav {
   transform: rotate(-20deg);
 }
+
+/* =========================
+   Circle Menu
+========================= */
 
 .circle-container {
   position: fixed;
@@ -40,7 +56,7 @@ body {
   transition: transform 0.5s linear;
 }
 
-.container.show-nav .circle {
+.page-container.show-nav .circle {
   transform: rotate(-70deg);
 }
 
@@ -52,8 +68,8 @@ body {
   height: 100px;
   background: transparent;
   border: 0;
-  font-size: 26px;
   color: #fff;
+  font-size: 26px;
 }
 
 .circle button:focus {
@@ -70,10 +86,9 @@ body {
   transform-origin: top left;
 }
 
-.container.show-nav + nav li {
-  transform: translateX(0);
-  transition-delay: 0.3s;
-}
+/* =========================
+   Navigation
+========================= */
 
 nav {
   position: fixed;
@@ -83,21 +98,26 @@ nav {
 }
 
 nav ul {
-  list-style-type: none;
+  list-style: none;
   padding-left: 30px;
 }
 
 nav ul li {
-  text-transform: uppercase;
   color: #fff;
-  margin: 40px 0;
+  text-transform: uppercase;
+  margin: 30px 0;
   transform: translateX(-100%);
   transition: transform 0.4s ease-in;
 }
 
+.page-container.show-nav + nav li {
+  transform: translateX(0);
+  transition-delay: 0.3s;
+}
+
 nav ul li i {
-  font-size: 20px;
   margin-right: 10px;
+  font-size: 18px;
 }
 
 nav ul li + li {
@@ -110,83 +130,175 @@ nav ul li + li + li {
   transform: translateX(-200%);
 }
 
-nav a{
-  color: #fafafa;
+nav a {
+  color: white;
   text-decoration: none;
-  transition: all 0.5s;
+  transition: 0.3s;
 }
 
 nav a:hover {
-  color: #FF7979;
-  font-weight: bold;
-}
-
-.content img {
-  max-width: 100%;
-}
-
-.content {
-  max-width: 1000px;
-  margin: 50px auto;
-}
-
-.content h1 {
-  margin: 0;
-}
-
-.content small {
-  color: #555;
-  font-style: italic;
-}
-
-.content p {
-  color: #333;
-  line-height: 1.5;
-}
-
-/* Services */
-.services-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 25px;
-}
-
-.service-card {
-    background: white;
-    border-radius: 10px;
-    padding: 25px;
-    text-align: center;
-    box-shadow: 0 3px 10px rgba(0,0,0,.1);
-}
-
-.service-card img {
-    width: 100%;
-    border-radius: 8px;
-    margin-bottom: 15px;
-}
-
-/* CTA */
-.cta {
-    background: #0066cc;
-    color: white;
-    text-align: center;
-}
-
-.cta p {
-    color: rgba(255,255,255,.9);
-}
-
-/* Footer */
-footer {
-    background: #222;
-    color: white;
-    text-align: center;
-    padding: 20px;
+  color: #ff7979;
 }
 
 /* =========================
-   Hebrew RTL Support
-   ========================= */
+   Content
+========================= */
+
+.content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.content h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.content small {
+  display: block;
+  margin-bottom: 20px;
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.content p {
+  line-height: 1.7;
+  color: #444;
+}
+
+/* =========================
+   Hero Section
+========================= */
+
+.hero {
+  margin-bottom: 80px;
+}
+
+.hero-image {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-top: 30px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   Services
+========================= */
+
+.services {
+  margin-bottom: 80px;
+}
+
+.services h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2rem;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.service-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 3px 15px rgba(0,0,0,.08);
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0,0,0,.15);
+}
+
+.service-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.service-card h3 {
+  margin: 20px 20px 10px;
+}
+
+.service-card p {
+  margin: 0 20px 25px;
+}
+
+/* =========================
+   CTA
+========================= */
+
+.cta {
+  background: linear-gradient(135deg, #0066cc, #0054a6);
+  color: white;
+  text-align: center;
+  border-radius: 20px;
+  padding: 80px 40px;
+  margin: 80px 0;
+}
+
+.cta h2 {
+  margin-bottom: 15px;
+}
+
+.cta p {
+  color: rgba(255,255,255,.9);
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: white;
+  color: #0066cc;
+  text-decoration: none;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: #f1f1f1;
+}
+
+/* =========================
+   Contact
+========================= */
+
+.contact {
+  text-align: center;
+  margin: 80px 0;
+}
+
+.contact h2 {
+  margin-bottom: 20px;
+}
+
+.contact p {
+  margin-bottom: 10px;
+}
+
+/* =========================
+   Footer
+========================= */
+
+footer {
+  margin-top: 80px;
+  padding: 30px 0;
+  border-top: 1px solid #ddd;
+  text-align: center;
+  color: #777;
+}
+
+/* =========================
+   RTL Support
+========================= */
 
 html[dir="rtl"] body {
   direction: rtl;
@@ -194,22 +306,19 @@ html[dir="rtl"] body {
   font-family: 'Heebo', sans-serif;
 }
 
-/* Mirror rotating menu position */
 html[dir="rtl"] .circle-container {
   left: auto;
   right: -100px;
 }
 
-/* Reverse page rotation */
-html[dir="rtl"] .container.show-nav {
+html[dir="rtl"] .page-container.show-nav {
   transform: rotate(20deg);
 }
 
-html[dir="rtl"] .container.show-nav .circle {
+html[dir="rtl"] .page-container.show-nav .circle {
   transform: rotate(70deg);
 }
 
-/* Navigation from the right side */
 html[dir="rtl"] nav {
   left: auto;
   right: 0;
@@ -240,4 +349,26 @@ html[dir="rtl"] nav ul li i {
   margin-right: 0;
   margin-left: 10px;
 }
-``
+
+/* =========================
+   Mobile
+========================= */
+
+@media (max-width: 768px) {
+
+  .page-container {
+    padding: 30px;
+  }
+
+  .content h1 {
+    font-size: 2rem;
+  }
+
+  .hero-image {
+    height: 250px;
+  }
+
+  .cta {
+    padding: 50px 25px;
+  }
+}
