@@ -1,76 +1,193 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css" integrity="sha512-1PKOgIY59xJ8Co8+NE6FZ+LOAZKjy+KY8iq0G4B3CyeY6wYHN3yt9PW0XpSriVlkMXe40PTKnXrLnZ9+fkDaog==" crossorigin="anonymous" />
-    <link rel="stylesheet" href="style.css" />
-    <title>Rotating Navigation</title>
-  </head>
-  <body>
-    <div class="page-container">
-      <div class="circle-container">
-        <div class="circle">
-          <button id="close">
-            <i class="fas fa-times"></i>
-          </button>
-          <button id="open">
-            <i class="fas fa-bars"></i>
-          </button>
-        </div>
-      </div>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-      <div class="content">
-        <h1>External Users embedded into 3rd-party website (PM demo)</h1>
-        <small>Transforming Ideas Into Results</small>
-        <p>We help businesses grow with innovative solutions, modern technology, and expert support. Our team delivers reliable services designed to improve efficiency, increase productivity, and drive success.</p>
-        <h3>Our Services</h3>
+  <title>External Users PM Demo</title>
 
-        <section>
-        <div class="container">
-            <div class="services-grid">
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css"
+    integrity="sha512-1PKOgIY59xJ8Co8+NE6FZ+LOAZKjy+KY8iq0G4B3CyeY6wYHN3yt9PW0XpSriVlkMXe40PTKnXrLnZ9+fkDaog=="
+    crossorigin="anonymous">
 
-                <div class="service-card">
-                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=80"
-                         alt="Consulting">
-                    <h3>Business Consulting</h3>
-                    <p>Strategic guidance to help your business grow.</p>
-                </div>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-                <div class="service-card">
-                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=80"
-                         alt="Technology">
-                    <h3>Technology Solutions</h3>
-                    <p>Modern tools and systems for operational excellence.</p>
-                </div>
+<div class="page-container">
 
-                <div class="service-card">
-                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=80"
-                         alt="Digital Transformation">
-                    <h3>Digital Transformation</h3>
-                    <p>Innovative approaches to business modernization.</p>
-                </div>
+  <!-- Rotating Menu -->
+  <div class="circle-container">
+    <div class="circle">
 
-                <div class="service-card">
-                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=80"
-                         alt="Support">
-                    <h3>Customer Support</h3>
-                    <p>Reliable assistance whenever your team needs help.</p>
-                </div>
+      <button id="close">
+        <i class="fas fa-times"></i>
+      </button>
 
-            </div>
-        </div>
-    </section>
-      </div>
+      <button id="open">
+        <i class="fas fa-bars"></i>
+      </button>
+
     </div>
+  </div>
 
-    <nav>
-      <ul>
-        <li><i class="fas fa-home"></i><a href="#"> Home</a></li>
-        <li><i class="fas fa-user-alt"></i><a href="#"> About</a></li>
-        <li><i class="fas fa-envelope"></i><a href="#"> Contact</a></li>
-      </ul>
-    </nav>
+  <div class="content">
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+
+      <h1>External Users Embedded into 3rd‑Party Websites</h1>
+
+      <small>Transforming Ideas Into Results</small>
+
+      <p>
+        We help businesses grow with innovative solutions,
+        modern technology, and dedicated professional support.
+        Our team delivers reliable services designed to improve
+        efficiency, increase productivity and drive measurable success.
+      </p>
+
+      <img
+        class="hero-image"
+        src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=80"
+        alt="Business Team">
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+
+      <h2>Our Services</h2>
+
+      <div class="services-grid">
+
+        <div class="service-card">
+          <img
+            src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=80"
+            alt="Business Consulting">
+
+          <h3>Business Consulting</h3>
+
+          <p>
+            Strategic guidance to help organizations achieve
+            sustainable growth and operational excellence.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <img
+            src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=80"
+            alt="Technology Solutions">
+
+          <h3>Technology Solutions</h3>
+
+          <p>
+            Modern systems and technologies that increase
+            productivity and improve business performance.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <img
+            src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=80"
+            alt="Digital Transformation">
+
+          <h3>Digital Transformation</h3>
+
+          <p>
+            Innovative approaches that modernize business
+            operations and create better customer experiences.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <img
+            src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=80"
+            alt="Customer Support">
+
+          <h3>Customer Support</h3>
+
+          <p>
+            Reliable assistance and expert guidance
+            whenever your team needs help.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+
+      <h2>Ready to Grow Your Business?</h2>
+
+      <p>
+        Let's work together to create solutions that deliver
+        measurable value and long‑term success.
+      </p>
+
+      <a href="#contact" class="btn">
+        Contact Us
+      </a>
+
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+
+      <h2>Contact Us</h2>
+
+      <p>
+        Interested in learning more?
+        Reach out to our team and let's discuss your business needs.
+      </p>
+
+      <p>
+        📧 contact@businesssolutions.com
+      </p>
+
+      <p>
+        📞 +1 (555) 123‑4567
+      </p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>
+        © 2026 Business Solutions. All Rights Reserved.
+      </p>
+    </footer>
+
+  </div>
+
+</div>
+
+<!-- Navigation -->
+<nav>
+  <ul>
+
+    <li>
+      <i class="fas fa-home"></i>
+      <a href="#home">Home</a>
+    </li>
+
+    <li>
+      <i class="fas fa-briefcase"></i>
+      <a href="#services">Services</a>
+    </li>
+
+    <li>
+      <i class="fas fa-envelope"></i>
+      <a href="#contact">Contact</a>
+    </li>
+
+  </ul>
+</nav>
+
+<!-- RTL Support -->
 <script>
 (function () {
     const lang = (navigator.language || '').toLowerCase();
@@ -80,25 +197,16 @@
         document.documentElement.dir = 'rtl';
     }
 })();
-</script>    
-    <script src="script.js"></script>
-    <script defer src="https://ncpdwp-pmdemoenv2-eu-dwp.int.dsomlabs.helixops.ai/dwp/navigator/script/navigator-trigger.min.js" type="text/javascript" id="dwp-navigator__trigger-script"></script>
+</script>
 
-    <section class="cta">
-        <div class="container">
-            <h2>Ready to Grow Your Business?</h2>
-            <p>
-                Let's work together to create solutions that deliver
-                lasting value and measurable results.
-            </p>
-            <a href="#" class="btn" style="background:white;color:#0066cc;">
-                Contact Our Team
-            </a>
-        </div>
-    </section>
-    
-      <footer>
-        <p>&copy; 2026 Business Solutions. All Rights Reserved.</p>
-    </footer>
-  </body>
+<script src="script.js"></script>
+
+<script
+  defer
+  src="https://ncpdwp-pmdemoenv2-eu-dwp.int.dsomlabs.helixops.ai/dwp/navigator/script/navigator-trigger.min.js"
+  type="text/javascript"
+  id="dwp-navigator__trigger-script">
+</script>
+
+</body>
 </html>
