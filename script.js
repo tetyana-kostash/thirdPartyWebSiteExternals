@@ -1,7 +1,17 @@
-const open = document.getElementById('open')
-const close = document.getElementById('close')
-const container = document.querySelector('.container')
+const openBtn = document.getElementById('open');
+const closeBtn = document.getElementById('close');
+const pageContainer = document.querySelector('.page-container');
 
-open.addEventListener('click', () => container.classList.add('show-nav'))
+openBtn.addEventListener('click', () => {
+  pageContainer.classList.add('show-nav');
+});
 
-close.addEventListener('click', () => container.classList.remove('show-nav'))
+closeBtn.addEventListener('click', () => {
+  pageContainer.classList.remove('show-nav');
+});
+
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') {
+    pageContainer.classList.remove('show-nav');
+  }
+});
